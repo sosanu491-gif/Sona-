@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<title>For Sona ❤️</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia;
+}
+body{
+background:
+radial-gradient(circle,#16061f,#000);
+overflow:hidden;
+color:white;
+height:100vh;
+}
+.page{
+position:absolute;
+inset:0;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+transition:1.8s;
+padding:25px;
+text-align:center;
+}
+.hide{
+opacity:0;
+pointer-events:none;
+transform:scale(.9);
+}
+.star{
+position:absolute;
+animation:blink 2s infinite;
+}
+@keyframes blink{
+50%{
+opacity:.2;
+}
+}
+.typing{
+font-size:34px;
+max-width:750px;
+animation:appear 4s;
+}
+@keyframes appear{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+}
+.gift{
+font-size:170px;
+cursor:pointer;
+animation:beat 1.5s infinite;
+filter:drop-shadow(0 0 40px hotpink);
+}
+@keyframes beat{
+50%{
+transform:scale(1.12);
+}
+}
+.title{
+font-size:60px;
+margin:15px;
+}
+.msg{
+font-size:23px;
+line-height:2;
+max-width:760px;
+}
+.glow{
+animation:glow 2s infinite;
+}
+@keyframes glow{
+50%{
+text-shadow:
+0 0 40px pink,
+0 0 80px hotpink;
+}
+}
+.light{
+position:absolute;
+font-size:38px;
+animation:float linear infinite;
+}
+@keyframes float{
+from{
+transform:
+translateY(120vh)
+rotate(0deg);
+}
+to{
+transform:
+translateY(-120vh)
+rotate(360deg);
+}
+}
+button{
+margin-top:25px;
+padding:18px 40px;
+border:none;
+border-radius:40px;
+background:#ff4ba8;
+color:white;
+font-size:20px;
+cursor:pointer;
+box-shadow:
+0 0 30px hotpink;
+}
+.final{
+font-size:28px;
+line-height:2;
+max-width:850px;
+animation:appear 2s;
+}
+.fade{
+animation:fade 3s;
+}
+@keyframes fade{
+from{
+opacity:0;
+}
+}
+.fire{
+position:absolute;
+font-size:35px;
+animation:
+burst 3s linear forwards;
+}
+@keyframes burst{
+0%{
+opacity:1;
+transform:
+translateY(0)
+scale(.3);
+}
+100%{
+opacity:0;
+transform:
+translateY(-500px)
+scale(2);
+}
+}
+</style>
+</head>
+<body>
+<div class="page" id="intro">
+<div class="typing">
+✨
+<br><br>
+Kabhi kabhi kisi ko wish karne ke liye...
+<br><br>
+sirf words kaafi nahi hote...
+<br><br>
+Isliye...
+ye chota sa surprise ❤️
+</div>
+</div>
+<div class="page hide" id="gift">
+<div class="gift"
+onclick="openGift()">
+🎁
+</div>
+<br>
+Touch gently ❤️
+</div>
+<div class="page hide" id="wish">
+<div class="title glow">
+🎂 HAPPY BIRTHDAY
+</div>
+<div class="title">
+SONA ❤️
+</div>
+<div class="msg">
+Pata nahi tum kitna yaad rakhogi...
+<br><br>
+Bas itna chahta hu—
+<br>
+Aaj tum smile karo ✨
+<br><br>
+Aur agar smile aa gayi...
+to surprise successful ❤️
+</div>
+<button
+onclick="finalScene()">
+Open Final Surprise
+</button>
+</div>
+<div class="page hide"
+id="end">
+<div style="
+font-size:100px;
+animation:beat 2s infinite">
+🎈✨❤️
+</div>
+<div class="final fade">
+Sona...
+<br><br>
+Aaj tumhara birthday hai...
+<br>
+aur bas ek baat bolni thi—
+<br><br>
+Tumhari smile...
+kisi bhi din ko beautiful bana sakti hai ❤️
+<br><br>
+Agar kabhi meri jagah...
+tumhari life me bani...
+to har birthday ko yaadgar bana dunga ✨
+<br><br>
+Filhaal—
+khush rehna...
+haste rehna...
+aur apne sapno ko kabhi mat chhodna 🌙
+<br><br>
+❤️ HAPPY BIRTHDAY ❤️
+<br><br>
+— Someone who wants to see you smile
+</div>
+</div>
+<script>
+for(let i=0;i<100;i++){
+let s=document.createElement("div")
+s.className="star"
+s.innerHTML="✨"
+s.style.left=
+Math.random()*100+"vw"
+s.style.top=
+Math.random()*100+"vh"
+s.style.fontSize=
+10+Math.random()*20+"px"
+document.body.appendChild(s)
+}
+for(let i=0;i<30;i++){
+let l=document.createElement("div")
+l.className="light"
+l.innerHTML=
+["💖","✨","💕","🌸"]
+[Math.floor(Math.random()*4)]
+l.style.left=
+Math.random()*100+"vw"
+l.style.animationDuration=
+(5+Math.random()*6)+"s"
+document.body.appendChild(l)
+}
+setTimeout(()=>{
+intro.classList.add("hide")
+gift.classList.remove("hide")
+},5500)
+function openGift(){
+gift.classList.add("hide")
+wish.classList.remove("hide")
+let v=
+new SpeechSynthesisUtterance(
+"Happy Birthday Dear Sona"
+)
+v.rate=.85
+v.pitch=1.2
+speechSynthesis.speak(v)
+}
+function fireworks(){
+for(let i=0;i<35;i++){
+let f=
+document.createElement("div")
+f.className="fire"
+f.innerHTML=
+["✨","💖","🎈","❤️"]
+[Math.floor(Math.random()*4)]
+f.style.left=
+Math.random()*100+"vw"
+f.style.top="90vh"
+document.body.appendChild(f)
+setTimeout(
+()=>f.remove(),
+3000
+)
+}
+}
+function finalScene(){
+wish.classList.add("hide")
+end.classList.remove("hide")
+document.body.style.background=
+"radial-gradient(circle,#3a0b48,#000)"
+fireworks()
+let voice=
+new SpeechSynthesisUtterance(
+"Sona... Happy Birthday. Stay happy always."
+)
+voice.rate=.82
+voice.pitch=1.1
+speechSynthesis.speak(voice)
+}
+</script>
+</body>
+</
